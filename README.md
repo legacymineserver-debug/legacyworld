@@ -1,0 +1,2 @@
+# legacyworld
+Survival Server
